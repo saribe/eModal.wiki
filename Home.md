@@ -10,6 +10,7 @@ Download and link eModal.js script :
 Test the integration of eModal to display a modal for alert, for example.
 
 `// Display an alert modal with default titles (Attention)`
+
 `eModal.alert('You shall not pass!');`
 
 ## Quick Usage 
@@ -20,7 +21,34 @@ Test the integration of eModal to display a modal for alert, for example.
 
 eModal.alert(), this launch a non-blocking alert, using a bootstrap modal!
 
+basic way : Default title
+> var message = "Hello World!";
 
+> eModal.alert(message);
+
+basic way : Using custom title option
+> var url = "Hello World!";
+
+> var title = "Alert Title";
+
+> eModal.ajax(message, title);
+
+Custom way : Message using DOM element
+> var options = {
+
+>        message: $("#my-element-id"),
+
+>        title: 'Header title',
+
+>        size: 'lg',
+
+>        subtitle: 'smaller text header',
+
+>        useBin: true
+
+>    };
+
+> eModal.alert(options);
 
 #### Modal confirmation
 
