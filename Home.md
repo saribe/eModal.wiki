@@ -63,6 +63,12 @@ Test the integration of eModal to display a modal for alert for example.
     - description : set loading progress as message
         - Ex :
 
+* Name : loadingHtml
+    - type : bool
+    - default : 'false'
+    - description : set loading progress as message
+        - Ex using [Font-Awesome] class (https://github.com/FortAwesome/Font-Awesome) : `loadingHtml: '<span class="fa fa-circle-o-notch fa-spin fa-3x text-primary"></span><span class="h4">Loading</span>',`
+
 * Name : useBin
     - type : bool
     - default : 'false'
