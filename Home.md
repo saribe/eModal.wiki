@@ -34,7 +34,49 @@ Test the integration of eModal to display a modal for alert for example.
 
 ## Options
 * Name : title
-* - type : string
-* - default : 'Attention'
-* - description : The header title string
+    - type : string
+    - default : 'Attention'
+    - description : The header title string
+        - Ex :
 
+* Name : message
+    - type : string, DOM object or jQuery object
+    - default : ''
+    - description : The body message string or the HTML element. e.g.: $(selector)
+        - Ex :
+
+* Name : subtitle
+    - type : string
+    - default : ''
+    - description : The header subtitle string. This appear in a smaller text
+        - Ex :
+
+* Name : size
+    - type : string
+    - default : ''
+    - description : Defines the size of modal ['sm' | 'lg' | 'xl']
+        - Ex :
+
+* Name : loading
+    - type : bool
+    - default : 'false'
+    - description : set loading progress as message
+        - Ex :
+
+* Name : useBin
+    - type : bool
+    - default : 'false'
+    - description : set message as recyclable
+        - Ex :
+
+* Name : css
+    - type : object
+    - default : 'false'
+    - description : css object try apply into message body; only able if message == string
+        - Ex :
+
+* Name : buttons
+    - type : object
+    - default : ''
+    - description : Array of objects 
+        - Ex : ` buttons: [ { text: 'Fermer', close: true, style: 'info pull-left' }, { text: 'Sauvegarder',close: true, style: 'success' }],`
