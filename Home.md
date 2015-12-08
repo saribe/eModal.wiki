@@ -7,9 +7,9 @@
 Download and link eModal.js script : 
 `Ex: <script src="//mydomain.com/eModal/master/dist/eModal.min.js"></script>`
 
-Test the integration of eModal to display a modal for alert for example.
+Test the integration of eModal to display a modal for alert, for example.
 
-`// Display an alert modal with default title (Attention)`
+`// Display an alert modal with default titles (Attention)`
 `eModal.alert('You shall not pass!');`
 
 ## Quick Usage 
@@ -18,19 +18,23 @@ Test the integration of eModal to display a modal for alert for example.
 
 #### Modal Alert
 
+eModal.alert(), this launch a non-blocking alert, using a bootstrap modal!
+
+
+
 #### Modal confirmation
 
-#### Modal with ajax content 
+#### Modal with Ajax content 
 
 #### Modal Prompt
 
 ### Modal options
 
-#### Modal actions examples
+#### Modal action examples
 
 ### Button options
 
-#### Buttons actions examples
+#### Buttons action examples
 
 ## Options
 * Name : title
@@ -42,13 +46,13 @@ Test the integration of eModal to display a modal for alert for example.
 * Name : message
     - type : string, DOM object or jQuery object
     - default : ''
-    - description : The body message string or the HTML element. e.g.: $(selector)
+    - Description : The body message string or the HTML element. e.g.: $(selector)
         - Ex :
 
 * Name : subtitle
     - type : string
     - default : ''
-    - description : The header subtitle string. This appear in a smaller text
+    - Description : The header subtitles string. This appears in a smaller text.
         - Ex :
 
 * Name : size
@@ -72,19 +76,19 @@ Test the integration of eModal to display a modal for alert for example.
 * Name : useBin
     - type : bool
     - default : 'false'
-    - description : set message as recyclable
-        - Ex :
+    - Description : set dialog to be deleted or recycled. When 'useBin' is true, after closing the dialog, the element will be sent to a '#recycle-bin' container and all events will be preserved. If false, it will be deleted and it will not be possible to reuse the same element.
+        - Ex : `useBin: true,`
 
 * Name : css
     - type : object
     - default : 'false'
-    - description : css object try apply into message body; only able if message == string
+    - description : css object try applies into message body; only available if the message == string
         - Ex :
 
 * Name : url
     - type : string
     - default : ''
-    - description : use ajax to get data from this url. Content need to be HTML and like common body content (like between '<body>...</body>')
+    - Description : use Ajax to get data from this url. Content need to be HTML and like common body content (like between '<body>...</body>')
         - Ex : `url: "/views/ajax_data.php",`
 
 * Name : buttons
