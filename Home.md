@@ -37,7 +37,7 @@ Test the integration of eModal to display a modal for alert for example.
     - type : string
     - default : 'Attention'
     - description : The header title string
-        - Ex :
+        - Ex : `title: 'My new modal dialog',`
 
 * Name : message
     - type : string, DOM object or jQuery object
@@ -55,7 +55,7 @@ Test the integration of eModal to display a modal for alert for example.
     - type : string
     - default : ''
     - description : Defines the size of modal ['sm' | 'lg' | 'xl']
-        - Ex :
+        - Ex : `size: eModal.size.lg,`
 
 * Name : loading
     - type : bool
@@ -75,8 +75,14 @@ Test the integration of eModal to display a modal for alert for example.
     - description : css object try apply into message body; only able if message == string
         - Ex :
 
+* Name : url
+    - type : string
+    - default : ''
+    - description : use ajax to get data from this url. Content need to be HTML and like common body content (like between '<body>...</body>')
+        - Ex : `url: "/views/ajax_data.php",`
+
 * Name : buttons
     - type : object
     - default : ''
     - description : Array of objects 
-        - Ex : ` buttons: [ { text: 'Fermer', close: true, style: 'info pull-left' }, { text: 'Sauvegarder',close: true, style: 'success' }],`
+        - Ex : ` buttons: [ { text: 'Close', close: true, style: 'info pull-left' }, { text: 'Save',close: true, style: 'success' }],`
