@@ -16,6 +16,14 @@ Test the integration of eModal to display a modal for alert for example.
 
 ### Create modal
 
+#### Modal Alert
+
+#### Modal confirmation
+
+#### Modal with ajax content 
+
+#### Modal Prompt
+
 ### Modal options
 
 #### Modal actions examples
@@ -24,4 +32,9 @@ Test the integration of eModal to display a modal for alert for example.
 
 #### Buttons actions examples
 
-## Usage
+## Options
+* Name : title
+* * type : string
+* * default : 'Attention'
+* * description : The header title string
+
