@@ -34,7 +34,7 @@ Test the integration of eModal to display a modal for alert for example.
 
 ## Options
 * Name : title
-* * type : string
-* * default : 'Attention'
-* * description : The header title string
+** type : string
+** default : 'Attention'
+** description : The header title string
 
